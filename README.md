@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Divanshu Bansal
 
-<!--
-**divanshu-b/divanshu-b** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer building AI agents and full-stack products.
 
-Here are some ideas to get you started:
+- Designing AI agent systems at Meta — LLM-powered agent assist, RAG, and workflow automation
+- ~8 years building software across AI, backend, and product engineering
+- Previously Roku, Meesho, and Salesforce
+- BTech, IIT Roorkee
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I build
+
+- **AI agents & RAG systems** — retrieval pipelines, LLM evaluation, agent workflows
+- **Full-stack products** — React / TypeScript frontends, Node.js and Python backends, REST APIs
+- **Backend systems** — scalable services, data pipelines, cloud infrastructure (AWS)
+
+## Tech
+
+TypeScript · JavaScript · Python · React · Node.js · PostgreSQL · Redis · Docker · AWS
+
+## Featured projects
+
+- **AgentEval Studio** — full-stack platform to evaluate AI agent / RAG responses: datasets, scoring, citation checks, and quality dashboards. React, TypeScript, Node.js, SQLite. (coming soon)
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/divanshu-bansal/
